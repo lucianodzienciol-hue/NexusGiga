@@ -14107,6 +14107,14 @@
       "marca": "sony",
       "modelo": "14 gris",
       "date": "2026-11-27"
+    },
+    {
+      "code": "P37CP",
+      "status": "Recibida",
+      "equipment": "Telefono Celular",
+      "marca": "motorola",
+      "modelo": "Motorola",
+      "date": "2026-11-30"
     }
   ]
 }
