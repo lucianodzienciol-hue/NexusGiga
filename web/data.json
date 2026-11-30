@@ -14115,6 +14115,14 @@
       "marca": "motorola",
       "modelo": "Motorola",
       "date": "2026-11-30"
+    },
+    {
+      "code": "QDDLB",
+      "status": "Recibida",
+      "equipment": "Tv Stick",
+      "marca": "Mx",
+      "modelo": "Mx",
+      "date": "2026-11-30"
     }
   ]
 }
