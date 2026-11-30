@@ -14070,7 +14070,7 @@
     },
     {
       "code": "L57JE",
-      "status": "Recibida",
+      "status": "Entregada",
       "equipment": "Notebook",
       "marca": "Dell",
       "modelo": "17",
@@ -14110,7 +14110,7 @@
     },
     {
       "code": "P37CP",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "Telefono Celular",
       "marca": "motorola",
       "modelo": "Motorola",
@@ -14122,6 +14122,14 @@
       "equipment": "Tv Stick",
       "marca": "Mx",
       "modelo": "Mx",
+      "date": "2026-11-30"
+    },
+    {
+      "code": "YMHVL",
+      "status": "Finalizada",
+      "equipment": "Pc Escritorio",
+      "marca": "Ninguno",
+      "modelo": "ninguno",
       "date": "2026-11-30"
     }
   ]
