@@ -14131,6 +14131,22 @@
       "marca": "Ninguno",
       "modelo": "ninguno",
       "date": "2026-11-30"
+    },
+    {
+      "code": "W85DM",
+      "status": "Recibida",
+      "equipment": "bateria",
+      "marca": "dell",
+      "modelo": "",
+      "date": "2026-11-30"
+    },
+    {
+      "code": "HV8GZ",
+      "status": "Recibida",
+      "equipment": "Tv Box",
+      "marca": "Mx",
+      "modelo": "Mx",
+      "date": "2026-11-30"
     }
   ]
 }
