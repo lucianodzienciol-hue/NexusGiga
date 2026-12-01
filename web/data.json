@@ -14163,6 +14163,14 @@
       "marca": "Ninguno",
       "modelo": "ninguno",
       "date": "2026-12-01"
+    },
+    {
+      "code": "B32TB",
+      "status": "Recibida",
+      "equipment": "PC Escritorio",
+      "marca": "Ninguno",
+      "modelo": "Ninguno",
+      "date": "2026-12-01"
     }
   ]
 }
