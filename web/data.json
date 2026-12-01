@@ -14179,6 +14179,14 @@
       "marca": "Ninguno",
       "modelo": "Ninguno",
       "date": "2026-12-01"
+    },
+    {
+      "code": "PULEN",
+      "status": "Recibida",
+      "equipment": "Notebook",
+      "marca": "Dell",
+      "modelo": "Gris i5",
+      "date": "2026-12-01"
     }
   ]
 }
