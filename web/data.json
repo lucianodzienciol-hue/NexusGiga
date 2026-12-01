@@ -666,7 +666,7 @@
       "name": "Auricular AKG Tipo C",
       "price": 16500,
       "cost": 0,
-      "stock": 0,
+      "stock": 1,
       "category": "Auriculares",
       "source": "web",
       "description": "",
@@ -14142,11 +14142,19 @@
     },
     {
       "code": "HV8GZ",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "Tv Box",
       "marca": "Mx",
       "modelo": "Mx",
       "date": "2026-11-30"
+    },
+    {
+      "code": "2VDYW",
+      "status": "Recibida",
+      "equipment": "Pc Escritorio",
+      "marca": "Ninguno",
+      "modelo": "Ninguno",
+      "date": "2026-12-01"
     }
   ]
 }
