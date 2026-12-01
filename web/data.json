@@ -14155,6 +14155,14 @@
       "marca": "Ninguno",
       "modelo": "Ninguno",
       "date": "2026-12-01"
+    },
+    {
+      "code": "EVS35",
+      "status": "Recibida",
+      "equipment": "Pc Escritorio",
+      "marca": "Ninguno",
+      "modelo": "ninguno",
+      "date": "2026-12-01"
     }
   ]
 }
