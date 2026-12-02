@@ -14195,6 +14195,14 @@
       "marca": "HP",
       "modelo": "15 Calcos",
       "date": "2026-12-02"
+    },
+    {
+      "code": "GTTJS",
+      "status": "Recibida",
+      "equipment": "Pc Escritorio",
+      "marca": "Ninguno",
+      "modelo": "ninguno",
+      "date": "2026-12-02"
     }
   ]
 }
