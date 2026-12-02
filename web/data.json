@@ -14187,6 +14187,14 @@
       "marca": "Dell",
       "modelo": "Gris i5",
       "date": "2026-12-01"
+    },
+    {
+      "code": "PMQHX",
+      "status": "Recibida",
+      "equipment": "Notebook",
+      "marca": "HP",
+      "modelo": "15 Calcos",
+      "date": "2026-12-02"
     }
   ]
 }
