@@ -14243,6 +14243,14 @@
       "marca": "Mx9",
       "modelo": "Mx9",
       "date": "2026-12-03"
+    },
+    {
+      "code": "28G5R",
+      "status": "Recibida",
+      "equipment": "pc escritorio",
+      "marca": "ninguna",
+      "modelo": "ninguno",
+      "date": "2026-12-03"
     }
   ]
 }
