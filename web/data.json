@@ -14134,7 +14134,7 @@
     },
     {
       "code": "W85DM",
-      "status": "Recibida",
+      "status": "Entregada",
       "equipment": "bateria",
       "marca": "dell",
       "modelo": "",
@@ -14198,7 +14198,7 @@
     },
     {
       "code": "GTTJS",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "Pc Escritorio",
       "marca": "Ninguno",
       "modelo": "ninguno",
@@ -14214,7 +14214,7 @@
     },
     {
       "code": "8SZQW",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "Tv Box",
       "marca": "T96",
       "modelo": "T96",
@@ -14250,6 +14250,22 @@
       "equipment": "pc escritorio",
       "marca": "ninguna",
       "modelo": "ninguno",
+      "date": "2026-12-03"
+    },
+    {
+      "code": "N4NUY",
+      "status": "Recibida",
+      "equipment": "tvbox",
+      "marca": "gadnic",
+      "modelo": "cuadrado",
+      "date": "2026-12-03"
+    },
+    {
+      "code": "TLV2W",
+      "status": "Recibida",
+      "equipment": "tvbox",
+      "marca": "xiaomi",
+      "modelo": "cuadrado",
       "date": "2026-12-03"
     }
   ]
