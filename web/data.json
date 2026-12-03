@@ -14227,6 +14227,22 @@
       "marca": "ninguno",
       "modelo": "ninguno",
       "date": "2026-12-03"
+    },
+    {
+      "code": "V2ANG",
+      "status": "Recibida",
+      "equipment": "Notebook",
+      "marca": "Toshiba",
+      "modelo": "Roja 15",
+      "date": "2026-12-03"
+    },
+    {
+      "code": "R73U4",
+      "status": "Recibida",
+      "equipment": "Tv Box",
+      "marca": "Mx9",
+      "modelo": "Mx9",
+      "date": "2026-12-03"
     }
   ]
 }
