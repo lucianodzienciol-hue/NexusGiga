@@ -10366,7 +10366,7 @@
       "name": "Teclado Inalambrico Genius KB-80",
       "price": 43000,
       "cost": 0,
-      "stock": 1,
+      "stock": 0,
       "category": "Teclados",
       "source": "web",
       "description": "Importado masivamente",
@@ -14062,7 +14062,7 @@
     },
     {
       "code": "AL4PH",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "notebook",
       "marca": "acer",
       "modelo": "15 gris",
