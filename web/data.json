@@ -14203,6 +14203,14 @@
       "marca": "Ninguno",
       "modelo": "ninguno",
       "date": "2026-12-02"
+    },
+    {
+      "code": "LYABV",
+      "status": "Recibida",
+      "equipment": "Consola",
+      "marca": "Play 4",
+      "modelo": "Sony",
+      "date": "2026-12-03"
     }
   ]
 }
