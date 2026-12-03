@@ -14222,7 +14222,7 @@
     },
     {
       "code": "AJMJJ",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "Pc Escritorio",
       "marca": "ninguno",
       "modelo": "ninguno",
@@ -14266,6 +14266,14 @@
       "equipment": "tvbox",
       "marca": "xiaomi",
       "modelo": "cuadrado",
+      "date": "2026-12-03"
+    },
+    {
+      "code": "WP3GR",
+      "status": "Recibida",
+      "equipment": "Notebook",
+      "marca": "Compaq",
+      "modelo": "14 negra",
       "date": "2026-12-03"
     }
   ]
