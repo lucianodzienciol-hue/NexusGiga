@@ -14211,6 +14211,22 @@
       "marca": "Play 4",
       "modelo": "Sony",
       "date": "2026-12-03"
+    },
+    {
+      "code": "8SZQW",
+      "status": "Recibida",
+      "equipment": "Tv Box",
+      "marca": "T96",
+      "modelo": "T96",
+      "date": "2026-12-03"
+    },
+    {
+      "code": "AJMJJ",
+      "status": "Recibida",
+      "equipment": "Pc Escritorio",
+      "marca": "ninguno",
+      "modelo": "ninguno",
+      "date": "2026-12-03"
     }
   ]
 }
