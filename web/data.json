@@ -14355,6 +14355,14 @@
       "marca": "Compaq",
       "modelo": "14 negra",
       "date": "2026-12-03"
+    },
+    {
+      "code": "DYPXQ",
+      "status": "Recibida",
+      "equipment": "pc escritorio",
+      "marca": "ninguna",
+      "modelo": "ninguno",
+      "date": "2026-12-07"
     }
   ]
 }
