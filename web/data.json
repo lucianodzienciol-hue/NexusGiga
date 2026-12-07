@@ -14363,6 +14363,14 @@
       "marca": "ninguna",
       "modelo": "ninguno",
       "date": "2026-12-07"
+    },
+    {
+      "code": "DEF5Z",
+      "status": "Recibida",
+      "equipment": "notebook",
+      "marca": "exo",
+      "modelo": "14 gris",
+      "date": "2026-12-07"
     }
   ]
 }
