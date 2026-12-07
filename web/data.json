@@ -14567,6 +14567,14 @@
       "marca": "Dell",
       "modelo": "14 negra",
       "date": "2026-12-07"
+    },
+    {
+      "code": "S6HAR",
+      "status": "Recibida",
+      "equipment": "pc escritorio",
+      "marca": "ninguna",
+      "modelo": "ninguna",
+      "date": "2026-12-07"
     }
   ]
 }
