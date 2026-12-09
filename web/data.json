@@ -14554,7 +14554,7 @@
     },
     {
       "code": "6SZHK",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "pc escritorio",
       "marca": "niguna",
       "modelo": "ninguna",
@@ -14575,6 +14575,14 @@
       "marca": "ninguna",
       "modelo": "ninguna",
       "date": "2026-12-07"
+    },
+    {
+      "code": "XA8TL",
+      "status": "Recibida",
+      "equipment": "TV Stick",
+      "marca": "Tv3",
+      "modelo": "Tv3",
+      "date": "2026-12-09"
     }
   ]
 }
