@@ -14583,6 +14583,14 @@
       "marca": "Tv3",
       "modelo": "Tv3",
       "date": "2026-12-09"
+    },
+    {
+      "code": "RYLD8",
+      "status": "Recibida",
+      "equipment": "notebook",
+      "marca": "lenovo",
+      "modelo": "15 gris",
+      "date": "2026-12-09"
     }
   ]
 }
