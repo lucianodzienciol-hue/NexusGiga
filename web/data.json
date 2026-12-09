@@ -14554,7 +14554,7 @@
     },
     {
       "code": "6SZHK",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "pc escritorio",
       "marca": "niguna",
       "modelo": "ninguna",
@@ -14586,7 +14586,7 @@
     },
     {
       "code": "RYLD8",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "notebook",
       "marca": "lenovo",
       "modelo": "15 gris",
@@ -14598,6 +14598,22 @@
       "equipment": "notebook",
       "marca": "hp",
       "modelo": "15 negra",
+      "date": "2026-12-09"
+    },
+    {
+      "code": "JZYPQ",
+      "status": "Recibida",
+      "equipment": "Impresora",
+      "marca": "HP",
+      "modelo": "HP",
+      "date": "2026-12-09"
+    },
+    {
+      "code": "DL62A",
+      "status": "Recibida",
+      "equipment": "Notebook",
+      "marca": "Dell",
+      "modelo": "15 Gris",
       "date": "2026-12-09"
     }
   ]
