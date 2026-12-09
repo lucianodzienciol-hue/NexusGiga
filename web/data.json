@@ -14538,7 +14538,7 @@
     },
     {
       "code": "DYPXQ",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "pc escritorio",
       "marca": "ninguna",
       "modelo": "ninguno",
@@ -14570,7 +14570,7 @@
     },
     {
       "code": "S6HAR",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "pc escritorio",
       "marca": "ninguna",
       "modelo": "ninguna",
@@ -14578,7 +14578,7 @@
     },
     {
       "code": "XA8TL",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "TV Stick",
       "marca": "Tv3",
       "modelo": "Tv3",
