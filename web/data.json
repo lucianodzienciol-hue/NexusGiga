@@ -14538,7 +14538,7 @@
     },
     {
       "code": "DYPXQ",
-      "status": "En Reparacion",
+      "status": "Finalizada",
       "equipment": "pc escritorio",
       "marca": "ninguna",
       "modelo": "ninguno",
@@ -14546,7 +14546,7 @@
     },
     {
       "code": "DEF5Z",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "notebook",
       "marca": "exo",
       "modelo": "14 gris",
@@ -14562,7 +14562,7 @@
     },
     {
       "code": "VU8AC",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "Notebook",
       "marca": "Dell",
       "modelo": "14 negra",
@@ -14590,6 +14590,14 @@
       "equipment": "notebook",
       "marca": "lenovo",
       "modelo": "15 gris",
+      "date": "2026-12-09"
+    },
+    {
+      "code": "TK8C8",
+      "status": "Recibida",
+      "equipment": "notebook",
+      "marca": "hp",
+      "modelo": "15 negra",
       "date": "2026-12-09"
     }
   ]
