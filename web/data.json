@@ -14586,7 +14586,7 @@
     },
     {
       "code": "RYLD8",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "notebook",
       "marca": "lenovo",
       "modelo": "15 gris",
@@ -14610,7 +14610,7 @@
     },
     {
       "code": "DL62A",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "Notebook",
       "marca": "Dell",
       "modelo": "15 Gris",
@@ -14622,6 +14622,14 @@
       "equipment": "Pc Escritorio",
       "marca": "Ninguno",
       "modelo": "ninguno",
+      "date": "2026-12-10"
+    },
+    {
+      "code": "ZDJCV",
+      "status": "Recibida",
+      "equipment": "All in One",
+      "marca": "HP",
+      "modelo": "24 Gris",
       "date": "2026-12-10"
     }
   ]
