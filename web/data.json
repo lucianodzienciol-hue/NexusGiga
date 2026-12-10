@@ -14615,6 +14615,14 @@
       "marca": "Dell",
       "modelo": "15 Gris",
       "date": "2026-12-09"
+    },
+    {
+      "code": "DV26L",
+      "status": "Finalizada",
+      "equipment": "Pc Escritorio",
+      "marca": "Ninguno",
+      "modelo": "ninguno",
+      "date": "2026-12-10"
     }
   ]
 }
