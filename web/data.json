@@ -14671,6 +14671,14 @@
       "marca": "ninguno",
       "modelo": "m2",
       "date": "2026-12-14"
+    },
+    {
+      "code": "VM3YA",
+      "status": "Recibida",
+      "equipment": "Consola",
+      "marca": "Play 5",
+      "modelo": "Play 5",
+      "date": "2026-12-14"
     }
   ]
 }
