@@ -14663,6 +14663,14 @@
       "marca": "Lenovo",
       "modelo": "15 Gris",
       "date": "2026-12-14"
+    },
+    {
+      "code": "MF9QX",
+      "status": "Recibida",
+      "equipment": "disco rigido",
+      "marca": "ninguno",
+      "modelo": "m2",
+      "date": "2026-12-14"
     }
   ]
 }
