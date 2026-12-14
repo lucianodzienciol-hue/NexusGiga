@@ -14647,6 +14647,22 @@
       "marca": "dell",
       "modelo": "15 gris",
       "date": "2026-12-11"
+    },
+    {
+      "code": "MWPK7",
+      "status": "Recibida",
+      "equipment": "Notebook",
+      "marca": "Samsung",
+      "modelo": "Np300",
+      "date": "2026-12-14"
+    },
+    {
+      "code": "7Z8QP",
+      "status": "Recibida",
+      "equipment": "Notebook",
+      "marca": "Lenovo",
+      "modelo": "15 Gris",
+      "date": "2026-12-14"
     }
   ]
 }
