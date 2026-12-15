@@ -14687,6 +14687,14 @@
       "marca": "Lenovo",
       "modelo": "15 Azul",
       "date": "2026-12-15"
+    },
+    {
+      "code": "GZLVD",
+      "status": "Recibida",
+      "equipment": "Notebook",
+      "marca": "Lenovo",
+      "modelo": "15 Gris Calcos",
+      "date": "2026-12-15"
     }
   ]
 }
