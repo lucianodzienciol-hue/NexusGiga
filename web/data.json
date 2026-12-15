@@ -14703,6 +14703,46 @@
       "marca": "dell",
       "modelo": "14 negra",
       "date": "2026-12-15"
+    },
+    {
+      "code": "Y5U3Q",
+      "status": "Recibida",
+      "equipment": "pc escritorio",
+      "marca": "niguna",
+      "modelo": "niguno",
+      "date": "2026-12-15"
+    },
+    {
+      "code": "AKYMP",
+      "status": "Recibida",
+      "equipment": "pc escritorio",
+      "marca": "ninguna",
+      "modelo": "ninguna",
+      "date": "2026-12-15"
+    },
+    {
+      "code": "FBTVD",
+      "status": "Recibida",
+      "equipment": "pc escritorio",
+      "marca": "ninguna",
+      "modelo": "ninguna",
+      "date": "2026-12-15"
+    },
+    {
+      "code": "UNP9G",
+      "status": "Recibida",
+      "equipment": "Notebook",
+      "marca": "Enova",
+      "modelo": "14 Negra",
+      "date": "2026-12-15"
+    },
+    {
+      "code": "2FZNM",
+      "status": "Recibida",
+      "equipment": "Notebook",
+      "marca": "Exo",
+      "modelo": "14 Gris",
+      "date": "2026-12-15"
     }
   ]
 }
