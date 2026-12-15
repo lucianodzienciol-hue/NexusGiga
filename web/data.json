@@ -14314,7 +14314,7 @@
     },
     {
       "code": "CSWJ4",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "Notebook",
       "marca": "Hp",
       "modelo": "Negra 17",
@@ -14666,7 +14666,7 @@
     },
     {
       "code": "MF9QX",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "disco rigido",
       "marca": "ninguno",
       "modelo": "m2",
@@ -14694,6 +14694,14 @@
       "equipment": "Notebook",
       "marca": "Lenovo",
       "modelo": "15 Gris Calcos",
+      "date": "2026-12-15"
+    },
+    {
+      "code": "AGUGN",
+      "status": "Recibida",
+      "equipment": "notebook",
+      "marca": "dell",
+      "modelo": "14 negra",
       "date": "2026-12-15"
     }
   ]
