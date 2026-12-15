@@ -14679,6 +14679,14 @@
       "marca": "Play 5",
       "modelo": "Play 5",
       "date": "2026-12-14"
+    },
+    {
+      "code": "Q358P",
+      "status": "Recibida",
+      "equipment": "Notebook",
+      "marca": "Lenovo",
+      "modelo": "15 Azul",
+      "date": "2026-12-15"
     }
   ]
 }
