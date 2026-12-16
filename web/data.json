@@ -14738,11 +14738,19 @@
     },
     {
       "code": "2FZNM",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "Notebook",
       "marca": "Exo",
       "modelo": "14 Gris",
       "date": "2026-12-15"
+    },
+    {
+      "code": "UC9LR",
+      "status": "Recibida",
+      "equipment": "Pc Escritorio",
+      "marca": "Ninguno",
+      "modelo": "Ninguno",
+      "date": "2026-12-16"
     }
   ]
 }
