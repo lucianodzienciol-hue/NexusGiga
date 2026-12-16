@@ -14698,7 +14698,7 @@
     },
     {
       "code": "AGUGN",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "notebook",
       "marca": "dell",
       "modelo": "14 negra",
@@ -14706,7 +14706,7 @@
     },
     {
       "code": "Y5U3Q",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "pc escritorio",
       "marca": "niguna",
       "modelo": "niguno",
@@ -14750,6 +14750,14 @@
       "equipment": "Pc Escritorio",
       "marca": "Ninguno",
       "modelo": "Ninguno",
+      "date": "2026-12-16"
+    },
+    {
+      "code": "CGM2Y",
+      "status": "Recibida",
+      "equipment": "pc escritorio",
+      "marca": "ninguna",
+      "modelo": "ninguna",
       "date": "2026-12-16"
     }
   ]
