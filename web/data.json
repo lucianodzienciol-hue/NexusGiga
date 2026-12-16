@@ -14730,7 +14730,7 @@
     },
     {
       "code": "UNP9G",
-      "status": "Recibida",
+      "status": "En Diagnostico",
       "equipment": "Notebook",
       "marca": "Enova",
       "modelo": "14 Negra",
@@ -14754,7 +14754,7 @@
     },
     {
       "code": "CGM2Y",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "pc escritorio",
       "marca": "ninguna",
       "modelo": "ninguna",
