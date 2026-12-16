@@ -14690,7 +14690,7 @@
     },
     {
       "code": "GZLVD",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "Notebook",
       "marca": "Lenovo",
       "modelo": "15 Gris Calcos",
@@ -14746,7 +14746,7 @@
     },
     {
       "code": "UC9LR",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "Pc Escritorio",
       "marca": "Ninguno",
       "modelo": "Ninguno",
@@ -14774,6 +14774,14 @@
       "equipment": "notebook",
       "marca": "sony",
       "modelo": "15 negra",
+      "date": "2026-12-16"
+    },
+    {
+      "code": "BB8R7",
+      "status": "Recibida",
+      "equipment": "Pc Escritorio",
+      "marca": "Ninguno",
+      "modelo": "Ninguno",
       "date": "2026-12-16"
     }
   ]
