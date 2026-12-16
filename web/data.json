@@ -14314,7 +14314,7 @@
     },
     {
       "code": "CSWJ4",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "Notebook",
       "marca": "Hp",
       "modelo": "Negra 17",
@@ -14746,7 +14746,7 @@
     },
     {
       "code": "UC9LR",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "Pc Escritorio",
       "marca": "Ninguno",
       "modelo": "Ninguno",
@@ -14758,6 +14758,14 @@
       "equipment": "pc escritorio",
       "marca": "ninguna",
       "modelo": "ninguna",
+      "date": "2026-12-16"
+    },
+    {
+      "code": "2E7NH",
+      "status": "Recibida",
+      "equipment": "notebook",
+      "marca": "hp",
+      "modelo": "15 gris",
       "date": "2026-12-16"
     }
   ]
