@@ -14762,10 +14762,18 @@
     },
     {
       "code": "2E7NH",
-      "status": "Recibida",
+      "status": "En Diagnostico",
       "equipment": "notebook",
       "marca": "hp",
       "modelo": "15 gris",
+      "date": "2026-12-16"
+    },
+    {
+      "code": "DFCFX",
+      "status": "Recibida",
+      "equipment": "notebook",
+      "marca": "sony",
+      "modelo": "15 negra",
       "date": "2026-12-16"
     }
   ]
