@@ -14778,7 +14778,7 @@
     },
     {
       "code": "BB8R7",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "Pc Escritorio",
       "marca": "Ninguno",
       "modelo": "Ninguno",
@@ -14786,10 +14786,18 @@
     },
     {
       "code": "TQJFJ",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "Pc Escritorio",
       "marca": "Ninguna",
       "modelo": "ninguna",
+      "date": "2026-12-17"
+    },
+    {
+      "code": "NRA6E",
+      "status": "Recibida",
+      "equipment": "Notebook",
+      "marca": "Dell",
+      "modelo": "7480",
       "date": "2026-12-17"
     }
   ]
