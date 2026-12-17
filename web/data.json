@@ -14658,7 +14658,7 @@
     },
     {
       "code": "7Z8QP",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "Notebook",
       "marca": "Lenovo",
       "modelo": "15 Gris",
@@ -14682,7 +14682,7 @@
     },
     {
       "code": "Q358P",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "Notebook",
       "marca": "Lenovo",
       "modelo": "15 Azul",
@@ -14783,6 +14783,14 @@
       "marca": "Ninguno",
       "modelo": "Ninguno",
       "date": "2026-12-16"
+    },
+    {
+      "code": "TQJFJ",
+      "status": "Recibida",
+      "equipment": "Pc Escritorio",
+      "marca": "Ninguna",
+      "modelo": "ninguna",
+      "date": "2026-12-17"
     }
   ]
 }
