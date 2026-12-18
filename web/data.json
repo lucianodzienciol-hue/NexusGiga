@@ -14799,6 +14799,14 @@
       "marca": "Dell",
       "modelo": "7480",
       "date": "2026-12-17"
+    },
+    {
+      "code": "AWANP",
+      "status": "Recibida",
+      "equipment": "Notebook",
+      "marca": "Hp",
+      "modelo": "15 Gris",
+      "date": "2026-12-18"
     }
   ]
 }
