@@ -14830,7 +14830,7 @@
     },
     {
       "code": "GZLVD",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "Notebook",
       "marca": "Lenovo",
       "modelo": "15 Gris Calcos",
@@ -14870,7 +14870,7 @@
     },
     {
       "code": "UNP9G",
-      "status": "Finalizada",
+      "status": "En Reparacion",
       "equipment": "Notebook",
       "marca": "Enova",
       "modelo": "14 Negra",
@@ -14954,6 +14954,14 @@
       "equipment": "Notebook",
       "marca": "Acer",
       "modelo": "15 Gris",
+      "date": "2026-12-18"
+    },
+    {
+      "code": "CUBT8",
+      "status": "Recibida",
+      "equipment": "Notebook",
+      "marca": "Asus",
+      "modelo": "15 Dorada",
       "date": "2026-12-18"
     }
   ]
