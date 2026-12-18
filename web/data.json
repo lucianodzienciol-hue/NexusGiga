@@ -14762,7 +14762,7 @@
     },
     {
       "code": "2E7NH",
-      "status": "En Diagnostico",
+      "status": "Finalizada",
       "equipment": "notebook",
       "marca": "hp",
       "modelo": "15 gris",
@@ -14802,9 +14802,17 @@
     },
     {
       "code": "AWANP",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "Notebook",
       "marca": "Hp",
+      "modelo": "15 Gris",
+      "date": "2026-12-18"
+    },
+    {
+      "code": "B7LSE",
+      "status": "Recibida",
+      "equipment": "Notebook",
+      "marca": "Acer",
       "modelo": "15 Gris",
       "date": "2026-12-18"
     }
