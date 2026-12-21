@@ -14782,7 +14782,7 @@
     },
     {
       "code": "KQPY5",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "notebook",
       "marca": "dell",
       "modelo": "15 gris",
@@ -14902,7 +14902,7 @@
     },
     {
       "code": "2E7NH",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "notebook",
       "marca": "hp",
       "modelo": "15 gris",
@@ -14958,7 +14958,7 @@
     },
     {
       "code": "CUBT8",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "Notebook",
       "marca": "Asus",
       "modelo": "15 Dorada",
