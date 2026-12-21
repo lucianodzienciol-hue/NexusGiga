@@ -14870,7 +14870,7 @@
     },
     {
       "code": "UNP9G",
-      "status": "En Reparacion",
+      "status": "Finalizada",
       "equipment": "Notebook",
       "marca": "Enova",
       "modelo": "14 Negra",
@@ -14970,6 +14970,14 @@
       "equipment": "Tv3",
       "marca": "Tv3",
       "modelo": "Tv3",
+      "date": "2026-12-21"
+    },
+    {
+      "code": "YAKLT",
+      "status": "Recibida",
+      "equipment": "Tv Box",
+      "marca": "mx9",
+      "modelo": "mx9",
       "date": "2026-12-21"
     }
   ]
