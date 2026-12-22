@@ -7086,7 +7086,7 @@
       "name": "Micro Sd de 128GB",
       "price": 38500,
       "cost": 0,
-      "stock": 1,
+      "stock": 0,
       "category": "Memorias",
       "source": "web",
       "description": "Importado masivamente",
@@ -14910,7 +14910,7 @@
     },
     {
       "code": "DFCFX",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "notebook",
       "marca": "sony",
       "modelo": "15 negra",
@@ -15002,6 +15002,14 @@
       "equipment": "Notebook",
       "marca": "Lenovo",
       "modelo": "14 Gris",
+      "date": "2026-12-22"
+    },
+    {
+      "code": "TQF2M",
+      "status": "Recibida",
+      "equipment": "pc escritorio",
+      "marca": "ninguna",
+      "modelo": "ninguna",
       "date": "2026-12-22"
     }
   ]
