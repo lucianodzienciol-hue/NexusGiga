@@ -7826,7 +7826,7 @@
       "name": "Mouse USB Comun",
       "price": 5500,
       "cost": 0,
-      "stock": 1,
+      "stock": 0,
       "category": "Mouse",
       "source": "web",
       "description": "Importado masivamente",
@@ -14638,7 +14638,7 @@
     },
     {
       "code": "R73U4",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "Tv Box",
       "marca": "Mx9",
       "modelo": "Mx9",
@@ -14870,7 +14870,7 @@
     },
     {
       "code": "UNP9G",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "Notebook",
       "marca": "Enova",
       "modelo": "14 Negra",
@@ -14878,7 +14878,7 @@
     },
     {
       "code": "2FZNM",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "Notebook",
       "marca": "Exo",
       "modelo": "14 Gris",
