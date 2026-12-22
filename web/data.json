@@ -15011,6 +15011,14 @@
       "marca": "ninguna",
       "modelo": "ninguna",
       "date": "2026-12-22"
+    },
+    {
+      "code": "FXLVN",
+      "status": "Recibida",
+      "equipment": "Netbook",
+      "marca": "Samsung",
+      "modelo": "10 negra",
+      "date": "2026-12-22"
     }
   ]
 }
