@@ -14862,7 +14862,7 @@
     },
     {
       "code": "KQPY5",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "notebook",
       "marca": "dell",
       "modelo": "15 gris",
@@ -15102,7 +15102,7 @@
     },
     {
       "code": "6RTMW",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "Pc Escritorio",
       "marca": "Ninguno",
       "modelo": "Ninguno",
@@ -15110,7 +15110,7 @@
     },
     {
       "code": "T8NLU",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "Tv Box",
       "marca": "Amazon",
       "modelo": "Amazon",
@@ -15118,7 +15118,7 @@
     },
     {
       "code": "MD2ES",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "Tv Stick",
       "marca": "M3",
       "modelo": "M3",
