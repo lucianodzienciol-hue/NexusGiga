@@ -15087,6 +15087,14 @@
       "marca": "Ninguno",
       "modelo": "Ninguno",
       "date": "2026-12-23"
+    },
+    {
+      "code": "T8NLU",
+      "status": "Recibida",
+      "equipment": "Tv Box",
+      "marca": "Amazon",
+      "modelo": "Amazon",
+      "date": "2026-12-23"
     }
   ]
 }
