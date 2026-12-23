@@ -15070,7 +15070,7 @@
     },
     {
       "code": "B7LSE",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "Notebook",
       "marca": "Acer",
       "modelo": "15 Gris",
@@ -15150,10 +15150,18 @@
     },
     {
       "code": "T8NLU",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "Tv Box",
       "marca": "Amazon",
       "modelo": "Amazon",
+      "date": "2026-12-23"
+    },
+    {
+      "code": "MD2ES",
+      "status": "Recibida",
+      "equipment": "Tv Stick",
+      "marca": "M3",
+      "modelo": "M3",
       "date": "2026-12-23"
     }
   ]
