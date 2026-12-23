@@ -15006,7 +15006,7 @@
     },
     {
       "code": "TQF2M",
-      "status": "Recibida",
+      "status": "Finalizada",
       "equipment": "pc escritorio",
       "marca": "ninguna",
       "modelo": "ninguna",
@@ -15019,6 +15019,14 @@
       "marca": "Samsung",
       "modelo": "10 negra",
       "date": "2026-12-22"
+    },
+    {
+      "code": "6RTMW",
+      "status": "Recibida",
+      "equipment": "Pc Escritorio",
+      "marca": "Ninguno",
+      "modelo": "Ninguno",
+      "date": "2026-12-23"
     }
   ]
 }
