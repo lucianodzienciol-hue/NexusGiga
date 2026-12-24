@@ -1411,7 +1411,7 @@
       <g:link>https://www.gigacomputers.com.ar/producto.html?id=1781814942477</g:link>
       <g:image_link>https://www.gigacomputers.com.ar/assets/products/prod_1781814942477.jpg</g:image_link>
       <g:price>9500.00 ARS</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:identifier_exists>false</g:identifier_exists>
       <g:product_type>GIGA Computers &gt; Cables</g:product_type>
