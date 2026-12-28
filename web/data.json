@@ -15131,6 +15131,14 @@
       "marca": "ninguna",
       "modelo": "ninguna",
       "date": "2026-12-28"
+    },
+    {
+      "code": "S64ME",
+      "status": "Finalizada",
+      "equipment": "disco rigido",
+      "marca": "wester digital",
+      "modelo": "wd elements",
+      "date": "2026-12-28"
     }
   ]
 }
