@@ -7763,7 +7763,7 @@
     {
       "id": "1798049266339",
       "code": "MOU785415",
-      "name": "Mouse Noga NG-M300",
+      "name": "Mouse Noga NG-M3",
       "price": 55000,
       "cost": 0,
       "stock": 0,
@@ -15138,6 +15138,14 @@
       "equipment": "disco rigido",
       "marca": "wester digital",
       "modelo": "wd elements",
+      "date": "2026-12-28"
+    },
+    {
+      "code": "WDSKL",
+      "status": "Recibida",
+      "equipment": "Notebook",
+      "marca": "Hp",
+      "modelo": "15 Blanca",
       "date": "2026-12-28"
     }
   ]
