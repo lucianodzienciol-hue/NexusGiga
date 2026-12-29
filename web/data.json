@@ -15147,6 +15147,14 @@
       "marca": "Hp",
       "modelo": "15 Blanca",
       "date": "2026-12-28"
+    },
+    {
+      "code": "KQVY5",
+      "status": "Recibida",
+      "equipment": "Notebook",
+      "marca": "Asus",
+      "modelo": "15 negra",
+      "date": "2026-12-29"
     }
   ]
 }
