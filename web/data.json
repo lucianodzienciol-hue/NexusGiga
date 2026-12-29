@@ -15155,6 +15155,14 @@
       "marca": "Asus",
       "modelo": "15 negra",
       "date": "2026-12-29"
+    },
+    {
+      "code": "UYTMD",
+      "status": "Recibida",
+      "equipment": "notebook",
+      "marca": "sony",
+      "modelo": "15 blanco",
+      "date": "2026-12-29"
     }
   ]
 }
