@@ -2726,7 +2726,7 @@
       "name": "Cable MicroUsb Samsung Original",
       "price": 4500,
       "cost": 0,
-      "stock": 0,
+      "stock": 1,
       "category": "Cables",
       "source": "web",
       "description": "Importado masivamente",
@@ -14942,7 +14942,7 @@
     },
     {
       "code": "FBTVD",
-      "status": "Finalizada",
+      "status": "Entregada",
       "equipment": "pc escritorio",
       "marca": "ninguna",
       "modelo": "ninguna",
