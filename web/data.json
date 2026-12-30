@@ -15171,6 +15171,14 @@
       "marca": "hp",
       "modelo": "omen",
       "date": "2026-12-30"
+    },
+    {
+      "code": "C6FUV",
+      "status": "Recibida",
+      "equipment": "Nass",
+      "marca": "WD",
+      "modelo": "WD",
+      "date": "2026-12-30"
     }
   ]
 }
